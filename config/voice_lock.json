@@ -1,0 +1,56 @@
+{
+  "defaults": {
+    "engine": "edge-tts",
+    "base_filter": "highpass=f=75,lowpass=f=12500,acompressor=threshold=-18dB:ratio=3:attack=5:release=60,loudnorm=I=-16:TP=-1.5:LRA=11"
+  },
+  "voices": {
+    "rajashekhara": {
+      "voice_id": "kn-IN-GaganNeural",
+      "rate": "-3%",
+      "pitch": "-4Hz",
+      "eq_filter": "equalizer=f=180:t=q:w=1.2:g=2,equalizer=f=3200:t=q:w=1.5:g=1.5"
+    },
+    "somashekhara": {
+      "voice_id": "kn-IN-GaganNeural",
+      "rate": "-11%",
+      "pitch": "-16Hz",
+      "eq_filter": "bass=g=5:f=140,treble=g=-2:f=4000"
+    },
+    "mahadeva": {
+      "voice_id": "kn-IN-GaganNeural",
+      "rate": "+3%",
+      "pitch": "+2Hz",
+      "eq_filter": "equalizer=f=2400:t=q:w=1.5:g=3,highpass=f=110"
+    },
+    "yakshasundara": {
+      "voice_id": "kn-IN-GaganNeural",
+      "rate": "-8%",
+      "pitch": "-12Hz",
+      "eq_filter": "bass=g=4:f=160,equalizer=f=1400:t=q:w=1.2:g=-2"
+    },
+    "nagashekhara": {
+      "voice_id": "kn-IN-GaganNeural",
+      "rate": "-9%",
+      "pitch": "-14Hz",
+      "eq_filter": "bass=g=3:f=150,equalizer=f=2600:t=q:w=1.8:g=-2.5"
+    },
+    "rajeshwari": {
+      "voice_id": "kn-IN-SapnaNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz",
+      "eq_filter": "bass=g=2:f=220,treble=g=-1:f=4500"
+    },
+    "yakshasundari": {
+      "voice_id": "kn-IN-SapnaNeural",
+      "rate": "+1%",
+      "pitch": "+3Hz",
+      "eq_filter": "treble=g=2.5:f=3600"
+    },
+    "nagasundari": {
+      "voice_id": "kn-IN-SapnaNeural",
+      "rate": "-1%",
+      "pitch": "+0Hz",
+      "eq_filter": "equalizer=f=1900:t=q:w=1.4:g=2"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "series_meta": {
+    "title": "ಚಕ್ರವ್ಯೂಹ",
+    "channel": "Chakravyuha Kannada",
+    "language": "kn",
+    "format": "short_drama_no_subtitles",
+    "target_duration_sec": 150,
+    "max_duration_sec": 180,
+    "cliffhanger_tail_sec": 12,
+    "platform": "youtube_shorts",
+    "auto_update_on_upload": true
+  },
+  "locked_canon": {
+    "start_arc": "birth_of_rajashekhara_normal_childhood_rajaloka_citizens_love_mahadeva_restricted",
+    "rajashekhara_motive": "win_for_yakshasundari_not_for_throne_or_ownership",
+    "rajaloka_rule": "somashekhara_rules_until_handover_then_guides_mahadeva_ignores_rajashekhara_no_harm",
+    "nagaloka_rule": "nagashekhara_is_father_of_nagasundari_does_not_easily_agree_shields_and_guards_slow_progression",
+    "yakshaloka_rule": "swayamvara_condition_requires_conquering_3_realms_first_rajaloka_then_nagaloka_then_yakshaloka_guardian_monsters",
+    "fourth_realm_rule": "bhuloka_hidden_until_after_marriage_unlocked_by_friend_challenge_no_early_foreshadowing",
+    "power_rule": "ayurvedavyuhachakra_gradual_discovery_absorb_on_kill_or_mercy_limit_break_mastery_required",
+    "support_rule": "skip_default_single_on_fatigue_both_only_major_turning_point",
+    "nagasundari_rule": "childhood_friend_unspoken_love_never_confess_never_sabotage"
+  },
+  "characters": {
+    "rajashekhara": {
+      "id": "char_rajashekhara",
+      "role": "hero_eldest_son",
+      "image": "assets/characters/rajashekhara.png",
+      "era_images": {
+        "childhood": "assets/characters/childhood/rajashekhara.png",
+        "youth": "assets/characters/rajashekhara.png",
+        "adult": "assets/characters/rajashekhara.png"
+      }
+    },
+    "somashekhara": {
+      "id": "char_somashekhara",
+      "role": "rajaloka_king_father",
+      "image": "assets/characters/somashekhara.png"
+    },
+    "rajeshwari": {
+      "id": "char_rajeshwari",
+      "role": "queen_mother",
+      "image": "assets/characters/rajeshwari.png"
+    },
+    "mahadeva": {
+      "id": "char_mahadeva",
+      "role": "younger_brother_agnivyuhachakra",
+      "image": "assets/characters/mahadeva.png",
+      "era_images": {
+        "childhood": "assets/characters/childhood/mahadeva.png",
+        "youth": "assets/characters/mahadeva.png",
+        "adult": "assets/characters/mahadeva.png"
+      }
+    },
+    "yakshasundara": {
+      "id": "char_yakshasundara",
+      "role": "yakshaloka_king_father_in_law",
+      "image": "assets/characters/yakshasundara.png"
+    },
+    "yakshasundari": {
+      "id": "char_yakshasundari",
+      "role": "yakshaloka_princess_wife",
+      "image": "assets/characters/yakshasundari.png",
+      "era_images": {
+        "childhood": "assets/characters/childhood/yakshasundari.png",
+        "youth": "assets/characters/yakshasundari.png",
+        "adult": "assets/characters/yakshasundari.png"
+      }
+    },
+    "nagashekhara": {
+      "id": "char_nagashekhara",
+      "role": "nagaloka_king_father",
+      "image": "assets/characters/nagashekhara.png"
+    },
+    "nagasundari": {
+      "id": "char_nagasundari",
+      "role": "nagaloka_princess_friend",
+      "image": "assets/characters/nagasundari.png",
+      "era_images": {
+        "childhood": "assets/characters/childhood/nagasundari.png",
+        "youth": "assets/characters/nagasundari.png",
+        "adult": "assets/characters/nagasundari.png"
+      }
+    }
+  },
+  "live_state": {
+    "last_episode": 0,
+    "current_arc": "arc_1_birth_and_childhood",
+    "character_era": "childhood",
+    "era_history": [
+      { "episode": 0, "era": "childhood" }
+    ],
+    "mahadeva_crowned": false,
+    "rajaloka_conquered": false,
+    "nagaloka_conquered": false,
+    "yakshaloka_guardians_defeated": false,
+    "yakshasundari_married": false,
+    "fourth_realm_unlocked": false,
+    "chakra_stage": "unknown_at_birth",
+    "acquired_powers": [],
+    "allies_and_agreements": [],
+    "open_cliffhanger": null,
+    "recent_twists": [],
+    "episodes_since_support_cameo": 0
+  },
+  "video_id_index": {}
+}
