@@ -84,11 +84,14 @@
     }
   },
   "live_state": {
-    "last_episode": 0,
-    "current_arc": "arc_1_birth_and_childhood",
+    "last_episode": 1,
+    "current_arc": "ರಾಜಶೇಖರನ ಜನನ ಹಾಗೂ ಪ್ರಜೆಗಳ ಅಪಾರ ಪ್ರೀತಿಯೊಂದಿಗೆ ಮೊದಲ ಹಂತದ ಬಾಲ್ಯದ ಕಥೆ ಆರಂಭವಾಗಿದೆ.",
     "character_era": "childhood",
     "era_history": [
-      { "episode": 0, "era": "childhood" }
+      {
+        "episode": 0,
+        "era": "childhood"
+      }
     ],
     "mahadeva_crowned": false,
     "rajaloka_conquered": false,
@@ -98,10 +101,17 @@
     "fourth_realm_unlocked": false,
     "chakra_stage": "unknown_at_birth",
     "acquired_powers": [],
-    "allies_and_agreements": [],
-    "open_cliffhanger": null,
-    "recent_twists": [],
-    "episodes_since_support_cameo": 0
+    "allies_and_agreements": [
+      "rajaloka_citizens"
+    ],
+    "open_cliffhanger": "ರಾಜಶೇಖರನ ಮೈಮೇಲೆ ಮೂಡಿದ ರಹಸ್ಯ ಚಕ್ರದ ಗುರುತು ಯಾರ ಕಣ್ಣಿಗೂ ಬೀಳದಂತೆ ತಡೆಯಲು ರಾಣಿ ರಾಜೇಶ್ವರಿ ಹೆಣಗಾಡುತ್ತಾಳೆ.",
+    "recent_twists": [
+      "ರಾಜಶೇಖರನ ಜನನದೊಂದಿಗೆ ರಾಜಲೋಕದ ಪ್ರಜೆಗಳು ಹರ್ಷೋದ್ಗಾರ ಮಾಡುತ್ತಾರೆ.",
+      "ಮಹಾದೇವನ ಅಗ್ನಿವ್ಯೂಹ ಚಕ್ರದ ಶಕ್ತಿಯಿಂದ ರಾಜಶೇಖರನನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ನಿರ್ಬಂಧಗಳನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ."
+    ],
+    "episodes_since_support_cameo": 1
   },
-  "video_id_index": {}
+  "video_id_index": {
+    "vid_0001_9d274e84": "ep_0001"
+  }
 }

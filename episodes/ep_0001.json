@@ -1,0 +1,90 @@
+{
+  "episode_id": "ep_0001",
+  "episode_number": 1,
+  "internal_video_id": "vid_0001_9d274e84",
+  "youtube_video_id": "BNhIH6rRZTw",
+  "replaced_youtube_ids": [],
+  "status": "uploaded",
+  "created_at": "2027-01-01T18:12:23.768086+00:00",
+  "title_kn": "ರಾಜಶೇಖರನ ಜನನ ಮತ್ತು ಬಾಲ್ಯ",
+  "description_kn": "ರಾಜಲೋಕದಲ್ಲಿ ರಾಜಶೇಖರನ ಜನನ. ಪ್ರಜೆಗಳ ಪ್ರೀತಿ ಮತ್ತು ಮಹಾದೇವನಿಗೆ ಇರುವ ಸುರಕ್ಷತೆಯ ನಿರ್ಬಂಧಗಳ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅವನ ಬಾಲ್ಯದ ದಿನಗಳು.",
+  "open_cliffhanger_kn": "ರಾಜಶೇಖರನ ಮೈಮೇಲೆ ಮೂಡಿದ ರಹಸ್ಯ ಚಕ್ರದ ಗುರುತು ಯಾರ ಕಣ್ಣಿಗೂ ಬೀಳದಂತೆ ತಡೆಯಲು ರಾಣಿ ರಾಜೇಶ್ವರಿ ಹೆಣಗಾಡುತ್ತಾಳೆ.",
+  "new_twists": [
+    "ರಾಜಶೇಖರನ ಜನನದೊಂದಿಗೆ ರಾಜಲೋಕದ ಪ್ರಜೆಗಳು ಹರ್ಷೋದ್ಗಾರ ಮಾಡುತ್ತಾರೆ.",
+    "ಮಹಾದೇವನ ಅಗ್ನಿವ್ಯೂಹ ಚಕ್ರದ ಶಕ್ತಿಯಿಂದ ರಾಜಶೇಖರನನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ನಿರ್ಬಂಧಗಳನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ."
+  ],
+  "arc_update": "ರಾಜಶೇಖರನ ಜನನ ಹಾಗೂ ಪ್ರಜೆಗಳ ಅಪಾರ ಪ್ರೀತಿಯೊಂದಿಗೆ ಮೊದಲ ಹಂತದ ಬಾಲ್ಯದ ಕಥೆ ಆರಂಭವಾಗಿದೆ.",
+  "character_era": "childhood",
+  "state_deltas": {
+    "character_era": "childhood",
+    "mahadeva_crowned": false,
+    "rajaloka_conquered": false,
+    "nagaloka_conquered": false,
+    "yakshaloka_guardians_defeated": false,
+    "yakshasundari_married": false,
+    "fourth_realm_unlocked": false,
+    "chakra_stage": "unknown_at_birth",
+    "added_powers": [],
+    "added_allies": [
+      "rajaloka_citizens"
+    ],
+    "episodes_since_support_cameo": 1
+  },
+  "shots": [
+    {
+      "speaker": "rajeshwari",
+      "era": "childhood",
+      "line": "ನಮ್ಮ ರಾಜಶೇಖರನ ಜನನ ರಾಜಲೋಕಕ್ಕೆ ಒಂದು ಹೊಸ ಯುಗದ ಮುನ್ಸೂಚನೆ.",
+      "image": "assets/characters/rajeshwari.png",
+      "motion": "zoom_in",
+      "visual_note": "ರಾಜೇಶ್ವರಿಯ ಮಡಿಲಲ್ಲಿ ನವಜಾತ ಶಿಶು ರಾಜಶೇಖರ."
+    },
+    {
+      "speaker": "somashekhara",
+      "era": "childhood",
+      "line": "ಪ್ರಜೆಗಳೆಲ್ಲರೂ ರಾಜಶೇಖರನನ್ನು ಕಣ್ಣುಗಳಲ್ಲಿ ಹೊತ್ತುಕೊಂಡು ಮೆರೆಯುತ್ತಿದ್ದಾರೆ.",
+      "image": "assets/characters/somashekhara.png",
+      "motion": "pan_right",
+      "visual_note": "ಕೋಣೆಯ ಹೊರಗೆ ಪ್ರಜೆಗಳು ಹರ್ಷದಿಂದ ಸಂಭ್ರಮಿಸುತ್ತಿರುವ ದೃಶ್ಯ."
+    },
+    {
+      "speaker": "rajeshwari",
+      "era": "childhood",
+      "line": "ಆದರೆ ಮಹಾದೇವನ ಸುರಕ್ಷತೆಗಾಗಿ ನಾವು ಕೆಲವು ಕಠಿಣ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಲೇಬೇಕು.",
+      "image": "assets/characters/rajeshwari.png",
+      "motion": "static",
+      "visual_note": "ರಾಜೇಶ್ವರಿಯ ಮುಖದಲ್ಲಿ ಆತಂಕದ ಛಾಯೆ."
+    },
+    {
+      "speaker": "somashekhara",
+      "era": "childhood",
+      "line": "ಮಹಾದೇವನ ಚಕ್ರದ ಶಕ್ತಿ ಅತಿಯಾಗುತ್ತಿದೆ, ಯಾರೂ ಹತ್ತಿರ ಹೋಗಬಾರದು.",
+      "image": "assets/characters/somashekhara.png",
+      "motion": "zoom_out",
+      "visual_note": "ಮಹಾದೇವನ ತೊಟ್ಟಿಲಿನ ಸುತ್ತ ಬೆಂಕಿಯ ತೆವಳುವಿಕೆ."
+    },
+    {
+      "speaker": "rajeshwari",
+      "era": "childhood",
+      "line": "ರಾಜಶೇಖರನ ಅಂತರಾಳದಲ್ಲಿ ಅಡಗಿರುವ ರಹಸ್ಯ ಚಕ್ರದ ಶಕ್ತಿ ಇನ್ನು ಹೊರಬರಲು ಕಾಲ ಕೂಡಿಬಂದಿಲ್ಲ.",
+      "image": "assets/characters/rajeshwari.png",
+      "motion": "zoom_in",
+      "visual_note": "ರಾಜಶೇಖರನ ಎದೆಯ ಮೇಲಿನ ತಿಳಿಯಾದ ಚಕ್ರದ ಗುರುತು ಮಿನುಗುತ್ತದೆ."
+    }
+  ],
+  "render_meta": {
+    "duration_sec": 31.13,
+    "silence_window_sec": [
+      19.13,
+      27.13
+    ],
+    "audio_hashes": {
+      "s_01": "9492a3e06065b533cc944e52fe27af285ec0cc4c967c6f2e52ee2a8e827319de",
+      "s_02": "b8b1960359d952dfe3f88df6a47e4f9237bf5dff377958673fd50db896510ff3",
+      "s_03": "ac548dfe45f44aaa53a9471d3e73c29e05d290cc98f23eab6967dc07dfc913ec",
+      "s_04": "96499a3498b3c2236767e6873e0499ceaa91782ea4de7aa0270f54a0b28b0176",
+      "s_05": "185d4d01c419381de50908efa69056d865144da3db9de10cfdc0cdfe5e5ceda2"
+    },
+    "video_sha256": "99836c6ea6d73ceea799b3c4b4c026e50be832b52dac9b380fa3f2816534f9d4"
+  }
+}
